@@ -1,0 +1,18 @@
+# Copy to config.local.yaml (gitignored) to override config.yaml locally.
+#
+# cp config.local.yaml.example config.local.yaml
+
+# app:
+#   locale: en
+#   speech_locale: en
+#   hotkey: "<super>+space"
+#   overlay_ui: "2"
+
+# cursor:
+#   workspace: /home/you/projects/my-repo
+
+# stt:
+#   provider: openai  # requires OPENAI_API_KEY in .env
+
+# tts:
+#   provider: openai

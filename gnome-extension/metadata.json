@@ -1,0 +1,9 @@
+{
+  "uuid": "cursor-voice-cli-toggle@local",
+  "name": "Cursor Voice CLI",
+  "description": "Start and stop the Cursor Voice assistant from GNOME Quick Settings (system menu).",
+  "version": 7,
+  "shell-version": ["49", "50", "51"],
+  "url": "https://github.com/theDavidCoen/cursor-voice-cli/tree/main/gnome-extension",
+  "settings-schema": "org.gnome.shell.extensions.cursor-voice-cli-toggle"
+}

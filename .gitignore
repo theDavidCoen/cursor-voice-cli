@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Local config and secrets
+config.local.yaml
+.env
+
+# Runtime
+logs/
+*.log
+
+# tmux socket (created at runtime under ~/.cache)
+.cache/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+.cursor/

@@ -1,0 +1,12 @@
+# Wayland — global hotkeys must be set in your compositor (not inside this app).
+# Install provides: cursor-voice-cli-trigger
+#
+# Hyprland (~/.config/hypr/hyprland.conf):
+#   bind = SUPER, SPACE, exec, cursor-voice-cli-trigger
+#
+# Sway (~/.config/sway/config):
+#   bindsym $mod+space exec cursor-voice-cli-trigger
+#
+# KDE: System Settings → Shortcuts → Custom → command: cursor-voice-cli-trigger
+#
+# Keep Cursor Voice CLI running in the background, then press your bound key.

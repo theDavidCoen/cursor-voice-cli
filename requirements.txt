@@ -1,0 +1,12 @@
+# Cursor Voice CLI overlay — Python dependencies
+PyQt6>=6.6.0
+numpy>=1.26.0
+sounddevice>=0.4.6
+soundfile>=0.12.1
+faster-whisper>=1.0.3
+edge-tts>=6.1.12
+pynput>=1.7.6
+pydub>=0.25.1
+audioop-lts>=0.2.1; python_version >= "3.13"
+PyYAML>=6.0.1
+openai>=1.40.0

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Install Cursor Voice CLI
+Comment=One-click setup for Cursor Voice CLI
+Exec=bash -lc 'cd "/home/david/Documenti/cursor-voice-cli" && ./install.sh'
+Path=/home/david/Documenti/cursor-voice-cli
+Icon=system-software-install
+Terminal=true
+Categories=Utility;

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.cursor-voice-cli-toggle"
+          path="/org/gnome/shell/extensions/cursor-voice-cli-toggle/">
+    <key name="toggle-script" type="s">
+      <default>''</default>
+      <summary>Path to the toggle helper script</summary>
+      <description>
+        Leave empty to use the script bundled with this extension.
+        Override to use a custom launcher.
+      </description>
+    </key>
+    <key name="launch-command" type="s">
+      <default>'cursor-voice-cli'</default>
+      <summary>Command used to start the assistant</summary>
+      <description>
+        Must be on PATH, or set an absolute path (e.g. /home/you/.local/bin/cursor-voice-cli).
+      </description>
+    </key>
+    <key name="tray-box" type="s">
+      <default>'right'</default>
+      <summary>Panel area for the icon</summary>
+      <description>
+        Where to show the icon: right (near Wi‑Fi/Battery), left, or center.
+      </description>
+    </key>
+  </schema>
+</schemalist>

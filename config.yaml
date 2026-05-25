@@ -1,0 +1,76 @@
+# Cursor Voice CLI — configuration
+
+app:
+  hotkey: "<super>+v"
+  overlay_width: 520
+  overlay_height: 128
+  overlay_size: 88
+  overlay_ui: "1"
+  studio_width: 720
+  studio_height: 400
+  always_on_top: true
+  locale: it
+  speech_locale: it
+
+audio:
+  sample_rate: 16000
+  channels: 1
+  silence_duration: 1.2
+  speech_threshold: 0.015
+  max_record_seconds: 30
+  barge_in_enabled: true
+  barge_in_grace_seconds: 1.2
+  interrupt_speech_threshold: 0.055
+  interrupt_blocks_required: 5
+
+stt:
+  provider: local
+  local_model: base
+  local_device: cpu
+  local_compute_type: int8
+  openai_model: whisper-1
+  language: it
+
+tts:
+  provider: edge
+  edge_voice: it-IT-ElsaNeural
+  openai_model: gpt-4o-mini-tts
+  openai_voice: alloy
+
+conversation:
+  continuous: true
+  auto_start: false
+  wake_word_enabled: true
+  wake_words:
+    - computer
+    - hey computer
+    - cursor
+    - hey cursor
+  stop_phrases:
+    - stop
+    - basta
+
+cursor:
+  mode: terminal
+  binary: agent
+  workspace: null
+  tmux_session: cursor-voice-cli
+  open_terminal: true
+  terminal_emulator: gnome-terminal
+  interactive_args: []  # --trust is headless-only; interactive agent prompts once in terminal
+  response_stable_seconds: 4.0
+  response_poll_interval: 0.5
+  min_response_chars: 12
+  voice_reply: pane
+  timeout_seconds: 300
+  # headless fallback (mode: headless)
+  extra_args:
+    - --print
+    - --trust
+    - --output-format
+    - text
+  continue_session: true
+
+logging:
+  level: INFO
+  file: logs/cursor-voice-cli.log
